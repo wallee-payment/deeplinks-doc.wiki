@@ -1,7 +1,3 @@
-# Wallee Deep Link
-
-
-
 ## Getting started
 This documentation describes how Deep Links can trigger the wallee payment application. To invoke the payment application you invoke a URI with parameters. The parameters are expected to be UTF-8 encoded and the parameter themselves have to be [URL encoded](https://en.wikipedia.org/wiki/URL_encoding).
 
