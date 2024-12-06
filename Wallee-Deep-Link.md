@@ -283,5 +283,3 @@ This link provides more error codes possibilities [ERROR_CODES](https://lti.docs
 ## Important Note
 The payment application validates the input parameters according to the content (length, chars etc.) and will fail the transaction when the input does not correspond to this specification. 
 
-### Deep link tutorial 
-[STEP BY STEP TUTORIAL](WALLEE_DEEP_LINK_TUTORIAL.md)
